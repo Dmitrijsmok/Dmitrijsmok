@@ -12,7 +12,9 @@ QA specialist focused on AI-driven test automation, based in Riga, Latvia.
 - [qa-cypress-sandbox](https://github.com/Dmitrijsmok/qa-cypress-sandbox): Cypress tests in a Jenkins pipeline inside Docker, JUnit reports, and a mutation check that proves the tests can fail.
 - [Primovezo](https://primovezo.com): a multi-tenant e-commerce SaaS I founded, run as product owner and test (private code). Playwright end-to-end tests and integration tests run in GitHub Actions on every change.
 - [nordpool1hprices](https://github.com/Dmitrijsmok/nordpool1hprices): Android app with hourly Nord Pool electricity prices.
-- Open-source contributions to BYD infotainment apps: a real-range algorithm for [BYDMate](https://github.com/AndyShaman/BYDMate) and a parked-surveillance video screen deterrent for [Overdrive](https://github.com/yash-srivastava/Overdrive-release).
+- Open-source contributions to BYD infotainment apps (merged pull requests):
+    - [BYDMate](https://github.com/AndyShaman/BYDMate): manual range calculation ([#136](https://github.com/AndyShaman/BYDMate/pull/136)), speech onset pre-roll on Android 10 ([#358](https://github.com/AndyShaman/BYDMate/pull/358)), GigaAM voice model fix and better commands in a noisy cabin ([#436](https://github.com/AndyShaman/BYDMate/pull/436))
+    - [Overdrive](https://github.com/yash-srivastava/Overdrive-release): surveillance video support ([#254](https://github.com/yash-srivastava/Overdrive-release/pull/254))
 
 ### Contact
 
