@@ -1,5 +1,7 @@
 # Case study: split screen on BYD DiLink 3 (Android 10) in BYDMate
 
+**My role:** develop, QA and fix. The change passed the tests and my error-guessing checks on the car before release.
+
 **Result:** my fix made split screen work on Android 10 BYD head units where it did nothing before. The maintainer shipped its core in [BYDMate 4.5.1](https://github.com/AndyShaman/BYDMate/releases/tag/v4.5.1) ("method from PR #444, thanks Dmitrijsmok").
 
 - Project: [AndyShaman/BYDMate](https://github.com/AndyShaman/BYDMate), an open-source companion app for BYD cars (557 stars)
