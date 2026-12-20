@@ -2,10 +2,6 @@
 
 A 47-second walkthrough of the Smart Charging feature in my Android app: the car is plugged in at midday, the app holds charging while electricity is expensive and lets it run only in the cheap 15-minute slots of the night.
 
-<a href="media/smart-charging-showcase.mp4"><img src="media/smart-charging-poster-small.jpg" width="300" alt="Smart Charging showcase: charging session paused while the price is above the threshold"></a>
-
-[▶ Watch the video (MP4, 4 MB)](media/smart-charging-showcase.mp4)
-
 ## Screens
 
 <table border="0" style="width:100%; border-collapse:collapse; border:0;">
@@ -24,6 +20,8 @@ A 47-second walkthrough of the Smart Charging feature in my Android app: the car
 		</td>
 	</tr>
 </table>
+
+[▶ Watch the video (MP4, 4 MB)](media/smart-charging-showcase.mp4)
 
 ## What the video shows
 
