@@ -2,7 +2,7 @@
 
 A 47-second walkthrough of the Smart Charging feature in my Android app: the car is plugged in at midday, the app holds charging while electricity is expensive and lets it run only in the cheap 15-minute slots of the night.
 
-## Screens
+### Screens
 
 <table border="0" style="width:100%; border-collapse:collapse; border:0;">
 	<tr>
